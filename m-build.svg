@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80"><style>.ln{transform-box:fill-box;transform-origin:left;animation:ty 3.6s ease-out infinite}
+.l2{animation-delay:.5s}.l3{animation-delay:1s}
+@keyframes ty{0%{transform:scaleX(0)}25%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.cur{animation:cb 1s steps(2) infinite}@keyframes cb{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="4" y="6" width="112" height="68" rx="8" fill="#141418" stroke="#3A3A42"/>
+<text x="16" y="46" style="font-family:'DM Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:22px" fill="#FF5A2C">&lt;/&gt;</text>
+<rect class="ln l1" x="64" y="24" width="40" height="5" rx="2.5" fill="#F2EFEA" fill-opacity=".7"/>
+<rect class="ln l2" x="64" y="36" width="30" height="5" rx="2.5" fill="#F2EFEA" fill-opacity=".5"/>
+<rect class="ln l3" x="64" y="48" width="36" height="5" rx="2.5" fill="#FF5A2C"/>
+<rect class="cur" x="102" y="46" width="2.5" height="10" fill="#F2EFEA"/></svg>

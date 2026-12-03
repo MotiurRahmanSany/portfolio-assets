@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" preserveAspectRatio="xMidYMid slice">
+<style>.scan{animation:sc 3.6s ease-in-out infinite alternate}
+@keyframes sc{from{transform:translateY(24px)}to{transform:translateY(198px)}}
+.mask{transform-origin:352px 110px;animation:mk 2.4s ease-in-out infinite}
+@keyframes mk{0%,100%{transform:scale(.92);fill-opacity:.55}50%{transform:scale(1.04);fill-opacity:.85}}
+.halo{transform-origin:352px 110px;animation:hl 2.4s ease-in-out infinite}
+@keyframes hl{0%,100%{transform:scale(1.05);opacity:.5}50%{transform:scale(1.18);opacity:1}}
+.dice{animation:bk 1.6s steps(2) infinite}@keyframes bk{50%{opacity:.3}}
+.gl{animation:gl 7s ease-in-out infinite alternate;transform-origin:300px 110px}
+@keyframes gl{from{opacity:.6;transform:scale(1)}to{opacity:1;transform:scale(1.2)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19191E"/><stop offset="1" stop-color="#111114"/></linearGradient>
+<radialGradient id="og"><stop offset="0" stop-color="#FF5A2C" stop-opacity=".32"/><stop offset="1" stop-color="#FF5A2C" stop-opacity="0"/></radialGradient>
+<pattern id="dt" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#F2EFEA" fill-opacity=".07"/></pattern></defs>
+<rect width="600" height="220" fill="url(#bg)"/><rect width="600" height="220" fill="url(#dt)"/>
+<g class="gl"><circle cx="300" cy="110" r="230" fill="url(#og)"/></g>
+<defs><clipPath id="br"><ellipse cx="300" cy="110" rx="118" ry="86"/></clipPath>
+<radialGradient id="tis"><stop offset="0" stop-color="#3A3A42"/><stop offset=".8" stop-color="#24242A"/><stop offset="1" stop-color="#1A1A1F"/></radialGradient></defs>
+<ellipse cx="300" cy="110" rx="118" ry="86" fill="url(#tis)" stroke="#3A3A42"/>
+<g clip-path="url(#br)" fill="none" stroke="#4A4A54" stroke-width="1.4" stroke-opacity=".7">
+<path d="M300 26 C 290 60, 312 90, 298 130 S 306 180, 300 196"/>
+<path d="M220 70 C 250 80, 240 110, 262 120 S 250 160, 230 165"/><path d="M380 70 C 350 80, 360 110, 338 120 S 350 160, 370 165"/>
+<path d="M200 110 C 220 100, 230 120, 250 105"/><path d="M400 110 C 380 100, 370 120, 350 105"/></g>
+<g clip-path="url(#br)">
+<path class="halo" d="M338 78 C 372 72, 390 104, 378 128 C 368 150, 336 150, 326 130 C 316 110, 318 84, 338 78 Z" fill="#FF5A2C" fill-opacity=".18" stroke="#FF5A2C" stroke-opacity=".5" stroke-dasharray="3 5"/>
+<path class="mask" d="M342 88 C 366 84, 376 106, 368 122 C 360 138, 340 138, 334 124 C 328 110, 328 92, 342 88 Z" fill="#FF5A2C" fill-opacity=".75"/>
+<g class="scan"><rect x="170" y="0" width="260" height="2" fill="#FF5A2C"/><rect x="170" y="-40" width="260" height="40" fill="#FF5A2C" fill-opacity=".08"/></g></g>
+<text x="24" y="200" style="font-family:'DM Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.16em" fill="#8E8E97">BRISC-2025 // T1-CE</text>
+<text class="dice" x="470" y="200" style="font-family:'DM Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.16em" fill="#FF5A2C">DICE ▲</text></svg>

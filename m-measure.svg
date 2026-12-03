@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80"><style>.arc{stroke-dasharray:100;animation:ac 4s ease-in-out infinite}
+@keyframes ac{0%{stroke-dashoffset:100}50%{stroke-dashoffset:22}100%{stroke-dashoffset:100}}
+.nd{animation:nd 4s ease-in-out infinite}
+@keyframes nd{0%{transform:translate(60px,66px) rotate(-88deg)}50%{transform:translate(60px,66px) rotate(52deg)}100%{transform:translate(60px,66px) rotate(-88deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M18 66 A42 42 0 0 1 102 66" fill="none" stroke="#3A3A42" stroke-width="8" stroke-linecap="round"/>
+<path d="M18 66 A42 42 0 0 1 102 66" fill="none" stroke="#FF5A2C" stroke-width="8" stroke-linecap="round" pathLength="100" class="arc"/>
+<g class="nd" transform="translate(60 66)"><line x1="0" y1="0" x2="0" y2="-34" stroke="#F2EFEA" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="60" cy="66" r="5" fill="#F2EFEA"/></svg>

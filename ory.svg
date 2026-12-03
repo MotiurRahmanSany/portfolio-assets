@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" preserveAspectRatio="xMaxYMid slice">
+<style>.wb{transform-box:fill-box;transform-origin:center;animation:wb 1.1s ease-in-out infinite}
+@keyframes wb{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.rg{transform-origin:455px 150px;animation:rg 3s ease-out infinite}
+@keyframes rg{from{transform:scale(.6);opacity:1}to{transform:scale(3.2);opacity:0}}
+.glow{animation:gl 6s ease-in-out infinite alternate;transform-origin:520px 20px}
+@keyframes gl{from{transform:scale(1);opacity:.85}to{transform:scale(1.25);opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19191E"/><stop offset="1" stop-color="#111114"/></linearGradient>
+<radialGradient id="og"><stop offset="0" stop-color="#FF5A2C" stop-opacity=".5"/><stop offset="1" stop-color="#FF5A2C" stop-opacity="0"/></radialGradient>
+<pattern id="dt" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#F2EFEA" fill-opacity=".08"/></pattern>
+<linearGradient id="lf" x1="0" x2="1"><stop offset="0" stop-color="#111114" stop-opacity=".95"/><stop offset=".55" stop-color="#111114" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="600" height="300" fill="url(#bg)"/><rect width="600" height="300" fill="url(#dt)"/>
+<g class="glow"><circle cx="520" cy="20" r="260" fill="url(#og)"/></g>
+<g fill="none" stroke="#FF5A2C">
+<circle class="rg" cx="455" cy="150" r="40" stroke-opacity=".5"/><circle class="rg" style="animation-delay:1s" cx="455" cy="150" r="40" stroke-opacity=".5"/><circle class="rg" style="animation-delay:2s" cx="455" cy="150" r="40" stroke-opacity=".5"/></g>
+<rect class="wb" style="animation-delay:0.00s" x="360" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.45"/><rect class="wb" style="animation-delay:0.13s" x="374" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.80"/><rect class="wb" style="animation-delay:0.26s" x="388" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.65"/><rect class="wb" style="animation-delay:0.39s" x="402" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.50"/><rect class="wb" style="animation-delay:0.52s" x="416" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.85"/><rect class="wb" style="animation-delay:0.65s" x="430" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.70"/><rect class="wb" style="animation-delay:0.78s" x="444" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.55"/><rect class="wb" style="animation-delay:0.00s" x="458" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.90"/><rect class="wb" style="animation-delay:0.13s" x="472" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.75"/><rect class="wb" style="animation-delay:0.26s" x="486" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.60"/><rect class="wb" style="animation-delay:0.39s" x="500" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.45"/><rect class="wb" style="animation-delay:0.52s" x="514" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.80"/><rect class="wb" style="animation-delay:0.65s" x="528" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.65"/><rect class="wb" style="animation-delay:0.78s" x="542" y="110" width="6" height="80" rx="3" fill="#FF5A2C" fill-opacity="0.50"/>
+<rect width="600" height="300" fill="url(#lf)"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" preserveAspectRatio="xMaxYMid slice">
+<style>.rt{animation:rt 1s linear infinite}
+@keyframes rt{to{stroke-dashoffset:-28}}
+.pin{transform-box:fill-box;transform-origin:center;animation:pn 1.6s ease-out infinite}
+@keyframes pn{from{transform:scale(.6);opacity:1}to{transform:scale(1.8);opacity:0}}
+.pb{transform-box:fill-box;transform-origin:left;animation:pb 5s ease-in-out infinite}
+@keyframes pb{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.glow{animation:gl 6s ease-in-out infinite alternate;transform-origin:520px 20px}
+@keyframes gl{from{transform:scale(1);opacity:.85}to{transform:scale(1.25);opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19191E"/><stop offset="1" stop-color="#111114"/></linearGradient>
+<radialGradient id="og"><stop offset="0" stop-color="#FF5A2C" stop-opacity=".5"/><stop offset="1" stop-color="#FF5A2C" stop-opacity="0"/></radialGradient>
+<pattern id="dt" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#F2EFEA" fill-opacity=".08"/></pattern>
+<linearGradient id="lf" x1="0" x2="1"><stop offset="0" stop-color="#111114" stop-opacity=".95"/><stop offset=".55" stop-color="#111114" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="600" height="300" fill="url(#bg)"/><rect width="600" height="300" fill="url(#dt)"/>
+<g class="glow"><circle cx="520" cy="20" r="260" fill="url(#og)"/></g>
+<path d="M330 230 C 380 120, 450 250, 500 150 S 560 70, 575 80" fill="none" stroke="#2E2E36" stroke-width="10" stroke-linecap="round"/>
+<path class="rt" d="M330 230 C 380 120, 450 250, 500 150 S 560 70, 575 80" fill="none" stroke="#FF5A2C" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/>
+<circle cx="330" cy="230" r="9" fill="#F2EFEA"/><circle cx="330" cy="230" r="4" fill="#111114"/>
+<g><circle r="11" fill="#FF5A2C"/><circle r="4" fill="#111114"/><animateMotion dur="5s" repeatCount="indefinite" path="M330 230 C 380 120, 450 250, 500 150 S 560 70, 575 80" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"/></g>
+<g transform="translate(575 80)"><circle class="pin" r="16" fill="#3DDC97" fill-opacity=".25"/><circle r="7" fill="#3DDC97"/></g>
+<g transform="translate(360 40)"><rect width="150" height="44" rx="10" fill="#141418" stroke="#2A2A31"/>
+<text x="14" y="19" style="font-family:'DM Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:10px;letter-spacing:.14em" fill="#8E8E97">ORDER #2841</text>
+<rect x="14" y="27" width="122" height="5" rx="2.5" fill="#2A2A31"/><rect class="pb" x="14" y="27" width="122" height="5" rx="2.5" fill="#FF5A2C"/></g>
+<rect width="600" height="300" fill="url(#lf)"/>
+</svg>
